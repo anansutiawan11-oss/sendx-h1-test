@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SendX H1 Test — Bookmarklet</title>
+<style>body{font-family:sans-serif;max-width:640px;margin:40px auto;padding:0 16px;line-height:1.6}a.big{display:inline-block;background:#c00;color:#fff;font-size:22px;font-weight:700;padding:18px 28px;border-radius:12px;text-decoration:none;margin:18px 0}</style>
+</head>
+<body>
+<h1>SendX H1 Test</h1>
+<p>Bookmarklet untuk ngetes internal API SendX (akun A/B sendiri, read-only). Cara pakai di Safari iPhone:</p>
+<ol>
+<li><b>Tekan lama</b> tombol merah di bawah, lalu pilih <b>"Add to Bookmarks"</b> / "Tambah ke Bookmark".</li>
+<li>Buka <b>app.sendx.io</b> di Safari, pastikan login sebagai akun B ("Test B").</li>
+<li>Tap bookmark <b>"H1 Test"</b> dari bookmark Safari. Tunggu ~25 detik sampai kotak merah muncul.</li>
+<li>Screenshot kotak merahnya, kirim ke Muse.</li>
+</ol>
+<a class="big" href="javascript:fetch('https://raw.githubusercontent.com/anansutiawan11-oss/sendx-h1-test/master/h1-compact.js').then(r=>r.text()).then(t=>eval(t))">H1 Test — tekan lama, Add to Bookmarks</a>
+<p>Script yang dijalankan: <code>h1-compact.js</code> di repo ini (tes validateContent, html/screenshot, export/all, campaign/popup/share/resend, settings — semua read-only, hanya akun A/B sendiri).</p>
+</body>
+</html>
